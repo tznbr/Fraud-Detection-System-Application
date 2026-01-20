@@ -36,6 +36,7 @@ This project includes **exploratory data analysis (EDA), feature engineering, mo
 - **Confusion Matrix:** Model effectively detects fraud but has low precision due to imbalanced data  
 - **Insights:** Fraud is most prevalent in `TRANSFER` and `CASH_OUT` transactions. High-value transactions often signal fraud.
 
+---
 
 ## ✅ Notes
 - Dataset Credit: Fraud Detection Dataset - Kaggle (https://www.kaggle.com/datasets/amanalisiddiqui/fraud-detection-dataset?resource=download)
